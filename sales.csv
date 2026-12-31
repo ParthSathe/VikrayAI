@@ -1,0 +1,13 @@
+order_id,order_date,product,category,region,quantity,unit_price
+101,2026-01-04,Notebook,Stationery,West,12,55
+102,2026-01-12,Pen Set,Stationery,South,25,35
+103,2026-01-19,Backpack,Accessories,West,4,850
+104,2026-02-02,Bottle,Accessories,North,10,220
+105,2026-02-11,Notebook,Stationery,East,20,55
+106,2026-02-18,Desk Lamp,Electronics,South,3,1200
+107,2026-03-03,Pen Set,Stationery,West,30,35
+108,2026-03-09,Backpack,Accessories,North,6,850
+109,2026-03-17,Desk Lamp,Electronics,East,2,1200
+110,2026-03-25,Bottle,Accessories,South,14,220
+111,2026-04-05,Notebook,Stationery,North,18,55
+112,2026-04-14,Desk Lamp,Electronics,West,5,1200
