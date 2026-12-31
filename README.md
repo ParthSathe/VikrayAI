@@ -28,3 +28,41 @@ VikrayAI is a Python Flask-based web application designed to analyze sales data 
 - Hands-on experience with Pandas for data cleaning and analysis.
 - Experience in Excel and handling different data formats.
 - Understanding of data visualization and basic machine learning algorithms.
+
+## Setup & Installation
+
+### 1. Clone the Repository
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+cd VikrayAI
+```
+
+### 2. Create a Virtual Environment
+```bash
+python -m venv .venv
+```
+
+### 3. Activate the Virtual Environment (Windows)
+```bash
+.venv\Scripts\activate
+```
+
+### 4. Install Required Dependencies
+```bash
+pip install -r requirements.txt
+```
+
+### 5. Run the Application
+```bash
+python app.py
+```
+
+### 6. Open in Browser
+Visit:
+```text
+http://127.0.0.1:5000/register
+```
+
+Register a new account, log in, and start uploading your sales reports.
+
+**Note:** This project uses SQLite, so no separate database installation or configuration is required.
